@@ -1,0 +1,121 @@
+identificador_jogador,nome_completo,data_nascimento,nacionalidade,posicao,altura,pe_dominante
+1,Neymar da Silva Santos Júnior,1992-02-05,Brasileira,Atacante,1.75,Destro
+2,Vinicius José Paixão de Oliveira Júnior,2000-07-12,"Brasileira e Espanhola",Atacante,1.76,Destro
+3,Rodrygo Silva de Goes,2001-01-09,"Brasileira e Espanhola",Atacante,1.74,Destro
+4,Lionel Andrés Messi Cuccittini,1987-06-24,"Argentina, Espanhola e Italiana",Atacante,1.70,Canhoto
+5,Cristiano Ronaldo dos Santos Aveiro,1985-02-05,Portuguesa,Atacante,1.87,Destro
+6,Kylian Mbappé Lottin,1998-12-20,Francesa,Atacante,1.78,Destro
+7,Erling Braut Haaland,2000-07-21,"Norueguesa e Britânica",Atacante,1.94,Canhoto
+8,Kevin De Bruyne,1991-06-28,Belga,Meio-campista,1.81,Destro
+9,Luka Modrić,1985-09-09,Croata,Meio-campista,1.72,Destro
+10,Carlos Henrique Casimiro,1992-02-23,Brasileira,Volante,1.85,Destro
+11,Bruno Miguel Borges Fernandes,1994-09-08,Portuguesa,Meio-campista,1.79,Destro
+12,Gabriel Fernando de Jesus,1997-04-03,Brasileira,Atacante,1.75,Destro
+13,Raphael Dias Belloli,1996-12-14,"Brasileira e Italiana",Atacante,1.76,Canhoto
+14,Pedro González López,2002-11-25,Espanhola,Meio-campista,1.74,Destro
+15,Pablo Martín Páez Gavira,2004-08-05,Espanhola,Meio-campista,1.73,Destro
+16,Harry Edward Kane,1993-07-28,Inglesa,Atacante,1.88,Destro
+17,Mohamed Salah Hamed Mahrous Ghaly,1992-06-15,Egípcia,Atacante,1.75,Canhoto
+18,Alisson Ramsés Becker,1992-10-02,Brasileira,Goleiro,1.93,Destro
+19,Ederson Santana de Moraes,1993-08-17,"Brasileira e Portuguesa",Goleiro,1.88,Canhoto
+20,Virgil van Dijk,1991-07-08,Holandesa,Zagueiro,1.95,Destro
+21,Marcos Aoás Corrêa,1994-05-14,"Brasileira e Portuguesa",Zagueiro,1.83,Destro
+22,Thiago Emiliano da Silva,1984-09-22,"Brasileira e Francesa",Zagueiro,1.81,Destro
+23,Gabriel Barbosa Almeida,1996-08-30,Brasileira,Atacante,1.78,Destro
+24,Giorgian Daniel de Arrascaeta Benedetti,1994-06-01,Uruguaia,Meio-campista,1.72,Canhoto
+25,Pedro Guilherme Abreu dos Santos,1997-06-20,Brasileira,Atacante,1.85,Destro
+26,Givanildo Vieira de Sousa,1986-07-25,Brasileira,Atacante,1.80,Canhoto
+27,José Paulo Bezerra Maciel Júnior,1988-07-25,Brasileira,Volante,1.81,Destro
+28,Jonathan Calleri,1993-09-23,Argentina,Atacante,1.79,Destro
+29,Roger Krug Guedes,1996-10-02,Brasileira,Atacante,1.82,Destro
+30,Cássio Roberto Ramos,1987-06-06,Brasileira,Goleiro,1.96,Destro
+31,Jude Victor William Bellingham,2003-06-29,Inglesa,Meio-campista,1.86,Destro
+32,Philip Walter Foden,2000-05-28,Inglesa,Atacante,1.71,Canhoto
+33,Bernardo Mota Veiga de Carvalho e Silva,1994-08-10,Portuguesa,Meio-campista,1.73,Canhoto
+34,Rúben dos Santos Gato Alves Dias,1997-05-14,Portuguesa,Zagueiro,1.87,Destro
+35,Rodrigo Hernández Cascante,1996-06-22,Espanhola,Volante,1.91,Destro
+36,Declan Rice,1999-01-14,Inglesa,Volante,1.85,Destro
+37,Martin Ødegaard,1998-12-17,Norueguesa,Meio-campista,1.78,Canhoto
+38,Bukayo Ayoyinka Saka,2001-09-05,Inglesa,Atacante,1.78,Canhoto
+39,Son Heung-min,1992-07-08,Sul-coreana,Atacante,1.83,Destro
+40,Rafael Alexandre da Conceição Leão,1999-06-10,Portuguesa,Atacante,1.88,Destro
+41,Victor James Osimhen,1998-12-29,Nigeriana,Atacante,1.86,Destro
+42,Lautaro Javier Martínez,1997-08-22,Argentina,Atacante,1.74,Destro
+43,Nicolò Barella,1997-02-07,Italiana,Meio-campista,1.72,Destro
+44,Federico Chiesa,1997-10-25,Italiana,Atacante,1.75,Destro
+45,Gianluigi Donnarumma,1999-02-25,Italiana,Goleiro,1.96,Destro
+46,Thibaut Nicolas Marc Courtois,1992-05-11,Belga,Goleiro,2.00,Canhoto
+47,Marc-André ter Stegen,1992-04-30,Alemã,Goleiro,1.87,Destro
+48,Manuel Peter Neuer,1986-03-27,Alemã,Goleiro,1.93,Destro
+49,Jan Oblak,1993-01-07,Eslovena,Goleiro,1.88,Destro
+50,Mike Peterson Maignan,1995-07-03,Francesa,Goleiro,1.91,Destro
+51,Éder Gabriel Militão,1998-01-18,Brasileira,Zagueiro,1.86,Destro
+52,David Olatukunbo Alaba,1992-06-24,Austríaca,Zagueiro,1.80,Canhoto
+53,Antonio Rüdiger,1993-03-03,Alemã,Zagueiro,1.90,Destro
+54,Ronald Federico Araújo da Silva,1999-03-07,Uruguaia,Zagueiro,1.88,Destro
+55,William Alain André Gabriel Saliba,2001-03-24,Francesa,Zagueiro,1.92,Destro
+56,Trent John Alexander-Arnold,1998-10-07,Inglesa,Lateral-direito,1.75,Destro
+57,Reece James,1999-12-08,Inglesa,Lateral-direito,1.82,Destro
+58,Achraf Hakimi Mouh,1998-11-04,Marroquina,Lateral-direito,1.81,Destro
+59,João Pedro Cavaco Cancelo,1994-05-27,Portuguesa,Lateral-direito,1.82,Destro
+60,Andrew Henry Robertson,1994-03-11,Escocesa,Lateral-esquerdo,1.78,Canhoto
+61,Alphonso Boyle Davies,2000-11-02,Canadense,Lateral-esquerdo,1.83,Canhoto
+62,Theo Bernard François Hernández,1997-10-06,Francesa,Lateral-esquerdo,1.84,Canhoto
+63,Jordi Alba Ramos,1989-03-21,Espanhola,Lateral-esquerdo,1.70,Canhoto
+64,Sergio Busquets Burgos,1988-07-16,Espanhola,Volante,1.89,Destro
+65,Joshua Walter Kimmich,1995-02-08,Alemã,Volante,1.77,Destro
+66,N'Golo Kanté,1991-03-29,Francesa,Volante,1.68,Destro
+67,Frenkie de Jong,1997-05-12,Holandesa,Meio-campista,1.80,Destro
+68,Marco Verratti,1992-11-05,Italiana,Meio-campista,1.65,Destro
+69,Toni Kroos,1990-01-04,Alemã,Meio-campista,1.83,Destro
+70,İlkay Gündoğan,1990-10-24,Alemã,Meio-campista,1.80,Destro
+71,Bruno Guimarães Rodriguez Moura,1997-11-16,Brasileira,Meio-campista,1.82,Destro
+72,Lucas Tolentino Coelho de Lima,1997-08-27,Brasileira,Meio-campista,1.80,Canhoto
+73,Fábio Henrique Tavares,1993-10-23,Brasileira,Volante,1.88,Destro
+74,Richarlison de Andrade,1997-05-10,Brasileira,Atacante,1.84,Destro
+75,Antony Matheus dos Santos,2000-02-24,Brasileira,Atacante,1.72,Canhoto
+76,Julián Álvarez,2000-01-31,Argentina,Atacante,1.70,Destro
+77,Ángel Fabián Di María,1988-02-14,Argentina,Atacante,1.80,Canhoto
+78,Paulo Exequiel Dybala,1993-11-15,Argentina,Atacante,1.77,Canhoto
+79,Dušan Vlahović,2000-01-28,Sérvia,Atacante,1.90,Canhoto
+80,Romelu Menama Lukaku Bolingoli,1993-05-13,Belga,Atacante,1.91,Canhoto
+81,Robert Lewandowski,1988-08-21,Polonesa,Atacante,1.85,Destro
+82,Karim Mostafa Benzema,1987-12-19,Francesa,Atacante,1.85,Destro
+83,Luis Alberto Suárez Díaz,1987-01-24,Uruguaia,Atacante,1.82,Destro
+84,Edinson Roberto Cavani Gómez,1987-02-14,Uruguaia,Atacante,1.84,Destro
+85,Olivier Jonathan Giroud,1986-09-30,Francesa,Atacante,1.93,Destro
+86,Memphis Depay,1994-02-13,Holandesa,Atacante,1.76,Destro
+87,Serge David Gnabry,1995-07-14,Alemã,Atacante,1.75,Destro
+88,Leroy Aziz Sané,1996-01-11,Alemã,Atacante,1.83,Canhoto
+89,Kingsley Junior Coman,1996-06-13,Francesa,Atacante,1.79,Destro
+90,Ousmane Dembélé,1997-05-15,Francesa,Atacante,1.78,Destro
+91,Jack Peter Grealish,1995-09-10,Inglesa,Atacante,1.80,Destro
+92,Jadon Malik Sancho,2000-03-25,Inglesa,Atacante,1.80,Destro
+93,Marcus Rashford,1997-10-31,Inglesa,Atacante,1.85,Destro
+94,Cody Mathès Gakpo,1999-05-07,Holandesa,Atacante,1.93,Destro
+95,Steven Charles Bergwijn,1997-10-08,Holandesa,Atacante,1.78,Destro
+96,Xavi Quentin Shay Simons,2003-04-21,Holandesa,Meio-campista,1.79,Destro
+97,Jamal Musiala,2003-02-26,"Alemã e Inglesa",Meio-campista,1.83,Destro
+98,Florian Richard Wirtz,2003-05-03,Alemã,Meio-campista,1.76,Destro
+99,Eduardo Celmi Camavinga,2002-11-10,"Francesa e Angolana",Meio-campista,1.82,Canhoto
+100,Aurélien Djani Tchouaméni,2000-01-27,Francesa,Volante,1.87,Destro
+101,Enzo Jeremías Fernández,2001-01-17,Argentina,Meio-campista,1.78,Destro
+102,Alexis Mac Allister,1998-12-24,Argentina,Meio-campista,1.74,Destro
+103,Rodrigo Javier de Paul,1994-05-24,Argentina,Meio-campista,1.80,Destro
+104,Leandro Daniel Paredes,1994-06-29,Argentina,Volante,1.80,Destro
+105,Nahuel Molina Lucero,1998-04-06,Argentina,Lateral-direito,1.75,Destro
+106,Gonzalo Ariel Montiel,1997-01-01,Argentina,Lateral-direito,1.75,Destro
+107,Damián Emiliano Martínez Romero,1992-09-02,Argentina,Goleiro,1.95,Destro
+108,Lisandro Martínez,1998-01-18,Argentina,Zagueiro,1.75,Canhoto
+109,Cristian Gabriel Romero,1998-04-27,Argentina,Zagueiro,1.85,Destro
+110,Nicolás Hernán Gonzalo Otamendi,1988-02-12,Argentina,Zagueiro,1.83,Destro
+111,Keylor Antonio Navas Gamboa,1986-12-15,Costa-riquenha,Goleiro,1.85,Destro
+112,Francisco Guillermo Ochoa Magaña,1985-07-13,Mexicana,Goleiro,1.85,Destro
+113,Yassine Bounou,1991-04-05,Marroquina,Goleiro,1.92,Destro
+114,André Onana Onana,1996-04-02,Camaronesa,Goleiro,1.90,Destro
+115,Édouard Osoque Mendy,1992-03-01,Senegalesa,Goleiro,1.97,Destro
+116,Sadio Mané,1992-04-10,Senegalesa,Atacante,1.75,Destro
+117,Riyad Karim Mahrez,1991-02-21,Argelina,Atacante,1.79,Canhoto
+118,Nicolas Pépé,1995-05-29,"Francesa e Marfinense",Atacante,1.83,Canhoto
+119,Pierre-Emerick Emiliano François Aubameyang,1989-06-18,"Gabonesa e Francesa",Atacante,1.87,Destro
+120,Dazet Wilfried Armel Zaha,1992-11-10,"Britânica e Marfinense",Atacante,1.80,Destro
